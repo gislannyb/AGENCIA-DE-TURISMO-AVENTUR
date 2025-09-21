@@ -1,0 +1,144 @@
+<!DOCTYPE html> <!-- Define que o documento segue o padrão HTML5 -->
+<html lang="pt-BR"> <!-- Início do documento HTML e definição do idioma da página (Português do Brasil) -->
+<head> <!-- Cabeçalho do documento, contém metadados e links -->
+  <meta charset="UTF-8"> <!-- Define a codificação de caracteres como UTF-8 (suporta acentos e caracteres especiais) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Deixa o site responsivo em diferentes dispositivos -->
+  <title>AVENTUR</title> <!-- Título da aba do navegador -->
+  <link rel="stylesheet" href="style.css"> <!-- Importa o arquivo CSS externo para aplicar os estilos -->
+</head>
+<body> <!-- Início do corpo do site (conteúdo visível ao usuário) -->
+
+  <!-- ===== MENU SUPERIOR ===== -->
+  <nav class="navbar"> <!-- Cria a barra de navegação principal com a classe "navbar" -->
+    <div class="logo">🌍AVENTUR AGENCY</div> <!-- Logo da agência (texto com ícone de planeta) -->
+    <ul class="menu"> <!-- Lista do menu principal -->
+      <li><a href="#home">Início</a></li> <!-- Item do menu que leva à seção inicial -->
+      <li><a href="#destinos">Destinos</a></li> <!-- Item do menu que leva à seção de destinos -->
+      <li><a href="#contato">Contato</a></li> <!-- Item do menu que leva à seção de contato -->
+    </ul>
+  </nav> <!-- Fim da barra de navegação -->
+
+  <!-- ===== TELA INICIAL ===== -->
+  <section id="home" class="hero"> <!-- Seção principal (hero) identificada por "home" -->
+    <h1>Descubra o Mundo com a <span>AVENTUR</span></h1> <!-- Título de destaque, com "AVENTUR" em destaque usando <span> -->
+    <p>Pacotes exclusivos para você viajar sem preocupações.</p> <!-- Texto descritivo abaixo do título -->
+    <a href="#destinos" class="btn">Explorar Destinos</a> <!-- Botão que leva até a seção de destinos -->
+  </section> <!-- Fim da seção inicial -->
+
+  <!-- ===== DESTINOS ===== -->
+  <section id="destinos" class="destinos"> <!-- Seção de destinos, identificada por "destinos" -->
+    <h2>🌴 Nossos Pacotes de Viagem</h2> <!-- Subtítulo da seção de destinos -->
+    <div class="grid"> <!-- Container em grade para organizar os cards -->
+
+      <!-- Card 1 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="fernando de noronha.jpg" alt="Fernando De Noronha"> <!-- Imagem representando o Caribe -->
+        <h3>Praias de Fernando de Noronha</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel  </p> <!-- Descrição do pacote -->
+        <span>R$ 5.599,00 </span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+      <!-- Card 2 -->
+      <div class="card"> <!-- Segundo card de destino -->
+        <img src="jalapão.webp" alt="Jalapão"> <!-- Imagem representando a Europa -->
+        <h3>Tour pelo jalapão</h3> <!-- Nome do destino -->
+        <p>5 dias visitando as belezas naturais do Jalapão, com guia turistico incluso</p> <!-- Descrição do pacote -->
+        <span>R$ 4.999,00</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Europa')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Europa" -->
+      </div> <!-- Fim do segundo card -->
+
+      <!-- Card 3 -->
+      <div class="card"> <!-- Terceiro card de destino -->
+        <img src="MALDIVAS.jpg" alt="maldivas"> <!-- Imagem representando a Patagônia -->
+        <h3>Uma viagem expetacular para maldivas</h3> <!-- Nome do destino -->
+        <p>10 dias viagem para você curtir essas paisagens inesquecíveis.</p> <!-- Descrição do pacote -->
+        <span>R$ 9.899,90</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Europa')">Escolher</button> <!-- Botão (⚠ deveria ser "Patagônia", mas está repetido como "Europa") -->
+      </div> <!-- Fim do terceiro card -->
+
+       <!-- Card 4 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="lençois maranhenses.jpg" alt="lençois maranhenses"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+       <!-- Card 5 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="foz do iguaçu.jpg" alt="Foz do iguaçu"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+      <!-- Card 5 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="praia natal.webp" alt="Natal - RN"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+      <!-- Card 6 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="cristo redentor.webp" alt="Rio De Janeiro"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+      <!-- Card 7 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="gramados rs.jpg" alt="Gramados"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+      <!-- Card 7 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="japão.jpg" alt="Japão"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+      <!-- Card 7 -->
+      <div class="card"> <!-- Primeiro card de destino -->
+        <img src="paris.webp" alt="Paris"> <!-- Imagem representando o Caribe -->
+        <h3>Praias do Caribe</h3> <!-- Nome do destino -->
+        <p>7 dias com hotel all-inclusive em Cancún.</p> <!-- Descrição do pacote -->
+        <span>R$ 4.200</span> <!-- Preço do pacote -->
+        <button onclick="selecionarPlano('Caribe')">Escolher</button> <!-- Botão que executa a função selecionarPlano com o parâmetro "Caribe" -->
+      </div> <!-- Fim do primeiro card -->
+
+
+
+
+    </div> <!-- Fim da grade de cards -->
+  </section> <!-- Fim da seção de destinos -->
+
+  <!-- ===== CONTATO ===== -->
+  <!-- Rodapé do site com informações de contato -->
+  <footer class="contato"> <!-- Início do rodapé -->
+    <section id="contato" class="contato"> <!-- Seção de destinos, identificada por "destinos" -->
+    <div> <!-- Container para os textos -->
+      <p>🌍 AVENTUR &copy; 2025</p> <!-- Nome da agência e ano, com símbolo © -->
+      <p>Contato: <a href="mailto:#">#</a> | WhatsApp: (99) 99999-9999</p> <!-- Contato por email e WhatsApp fictício -->
+      <p>Siga-nos: <!-- Links para redes sociais -->
+        <a href="#" target="_blank">Instagram</a> | <!-- Link para Instagram (abre em nova aba) -->
+        <a href="#" target="_blank">Facebook</a> <!-- Link para Facebook (abre em nova aba) -->
+      </p>
+    </div> <!-- Fim do container do rodapé -->
+  </footer> <!-- Fim do rodapé -->
+
+</body> <!-- Fim do corpo do site -->
+</html> <!-- Fim do documento HTML -->
