@@ -1,0 +1,51 @@
+/* Estilos para o Pop-up (Modal) */
+.modal {
+  display: none; /* Inicia escondido */
+  position: fixed; /* Fixa na tela */
+  z-index: 1; /* Fica acima de outros elementos */
+  left: 0;
+  top: 0;
+  width: 100%; /* Largura total */
+  height: 100%; /* Altura total */
+  overflow: auto; /* Adiciona barra de rolagem se o conteúdo for muito grande */
+  background-color: rgb(0,0,0); /* Cor de fundo preta */
+  background-color: rgba(0,0,0,0.4); /* Fundo com transparência */
+  padding-top: 60px; /* Espaço do topo */
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto; /* Centraliza vertical e horizontalmente */
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%; /* Largura do conteúdo */
+  max-width: 600px; /* Largura máxima */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.modal-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.modal-content h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
