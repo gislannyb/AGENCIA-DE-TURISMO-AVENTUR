@@ -5,8 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Deixa o site responsivo em diferentes dispositivos -->
   <title>AVENTUR</title> <!-- Título da aba do navegador -->
   <link rel="stylesheet" href="style.css"> <!-- Importa o arquivo CSS externo para aplicar os estilos -->
+  <style>
+    /* Adiciona o modo escuro */
+    body.dark-mode {
+      background: #111;
+      color: #fff;
+    }
+    body.dark-mode .navbar {
+      background: #222;
+    }
+    #backToTop {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #444;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    /* Animações das seções */
+    .animar {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .animar.visivel {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+
 </head>
 <body> <!-- Início do corpo do site (conteúdo visível ao usuário) -->
+
 
   <!-- ===== MENU SUPERIOR ===== -->
   <nav class="navbar"> <!-- Cria a barra de navegação principal com a classe "navbar" -->
@@ -16,6 +51,15 @@
       <li><a href="#destinos">Destinos</a></li> <!-- Item do menu que leva à seção de destinos -->
       <li><a href="#contato">Contato</a></li> <!-- Item do menu que leva à seção de contato -->
     </ul>
+   <!-- Switch do modo escuro -->
+<div class="switch-container">
+  <label class="switch">
+    <input type="checkbox" id="toggleDark">
+    <span class="slider"></span>
+  </label>
+  <span>Modo Escuro</span>
+</div>
+  </nav>
   </nav> <!-- Fim da barra de navegação -->
 
   <!-- ===== TELA INICIAL ===== -->
@@ -139,6 +183,24 @@
       </p>
     </div> <!-- Fim do container do rodapé -->
   </footer> <!-- Fim do rodapé -->
+
+    <!-- Botão voltar ao topo -->
+  <button id="backToTop">↑</button>
+
+  <!-- Chama o JS separado -->
+  <script src="script.js"></script>
+
+<!-- Widget VLibras -->
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
 
 </body> <!-- Fim do corpo do site -->
 </html> <!-- Fim do documento HTML -->
