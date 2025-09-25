@@ -1,6 +1,6 @@
 <!DOCTYPE html> <!-- Define que o documento segue o padrão HTML5 -->
 <html lang="pt-BR"> <!-- Início do documento HTML e definição do idioma da página (Português do Brasil) -->
-<head> <!-- Cabeçalho do documento, contém metadados e links -->
+<head> <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"><!-- Cabeçalho do documento, contém metadados e links -->
   <meta charset="UTF-8"> <!-- Define a codificação de caracteres como UTF-8 (suporta acentos e caracteres especiais) -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Deixa o site responsivo em diferentes dispositivos -->
   <title>AVENTUR</title> <!-- Título da aba do navegador -->
@@ -38,10 +38,8 @@
       transform: translateY(0);
     }
   </style>
-
 </head>
 <body> <!-- Início do corpo do site (conteúdo visível ao usuário) -->
-
 
   <!-- ===== MENU SUPERIOR ===== -->
   <nav class="navbar"> <!-- Cria a barra de navegação principal com a classe "navbar" -->
@@ -66,12 +64,20 @@
   <section id="home" class="hero"> <!-- Seção principal (hero) identificada por "home" -->
     <h1>Descubra o Mundo com a <span>AVENTUR</span></h1> <!-- Título de destaque, com "AVENTUR" em destaque usando <span> -->
     <p>Pacotes exclusivos para você viajar sem preocupações.</p> <!-- Texto descritivo abaixo do título -->
-    <a href="#destinos" class="btn">Explorar Destinos</a> <!-- Botão que leva até a seção de destinos -->
+
+        <a href="#secao-destinos" class="btn">Explorar Destinos</a> 
+</section>
+
+<section id="secao-destinos">
+    <h2>Nossos Destinos de Viagem</h2>
+    </section>
+</a>
   </section> <!-- Fim da seção inicial -->
 
-  <!-- ===== DESTINOS ===== -->
-  <section id="destinos" class="destinos"> <!-- Seção de destinos, identificada por "destinos" -->
-    <h2>🌴 Nossos Pacotes de Viagem</h2> <!-- Subtítulo da seção de destinos -->
+      <!-- ===== BARRA DE PESQUISA ===== -->
+  <div class="search-container">
+    <input  type="text" id="searchInput" placeholder="🔍 Pesquisar destinos..." onkeyup="searchCards()">
+  </div>
     <div class="grid"> <!-- Container em grade para organizar os cards -->
 
       <!-- Card 1 -->

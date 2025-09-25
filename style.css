@@ -1,3 +1,8 @@
+/* ===== APLICANDO A FONTE ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
 /* ===== RESET ===== */
 * {
   margin: 0;               /* Remove a margem padrão de todos os elementos */
@@ -361,4 +366,38 @@ input:checked + .slider:before {
 
 .btn-libras:hover {
   transform: scale(1.1);
+}
+/* Barra de pesquisa mais elegante */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 15px auto 25px;
+  width: 100%;
+}
+
+.search-container input {
+  width: 50%; /* ocupa metade da largura da seção */
+  max-width: 400px;
+  padding: 10px 15px;
+  border: 2px solid #007bff;
+  border-radius: 25px; /* borda bem arredondada */
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Efeito quando o usuário clica para digitar */
+.search-container input:focus {
+  border-color: #0056b3;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ===== CABEÇALHO COM GRADIENTE ===== */
+.site-header {
+  background: linear-gradient(90deg, #0077b6, #0096c7); /* Azul → azul claro */
+  color: white;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* Sombra para destacar */
 }
